@@ -48,6 +48,7 @@ struct Solution {
     Solution(const GraphColoring &gc, const std::vector<int> &colors) : conflict_num(INT32_MAX), conflict_nodes_queue(gc.node_num), colors(colors) { calculate_conflicts(gc); }
 
     bool operator==(const Solution &other) const;
+    bool operator!=(const Solution &other) const { return !(*this == other); }
 
     [[nodiscard]] int conflict_node_num() const { return static_cast<int>(conflict_nodes_queue.size()); }
 

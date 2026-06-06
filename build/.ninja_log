@@ -1,0 +1,6 @@
+# ninja log v7
+5	777	8024479642624276	CMakeFiles/GraphColoring.dir/GraphColoring.cpp.obj	d87997a35f7739ec
+28	1393	8024479642854130	CMakeFiles/GraphColoring.dir/main.cpp.obj	780ee12da39fe2e8
+12	2049	8024479642678262	CMakeFiles/GraphColoring.dir/Solution.cpp.obj	a2c0c1745ba74916
+20	2884	8024479642760487	CMakeFiles/GraphColoring.dir/Solver.cpp.obj	3303f86f62867fce
+2885	3095	8024479671425220	GraphColoring.exe	361ad4de849983ab
